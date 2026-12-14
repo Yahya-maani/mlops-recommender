@@ -1,0 +1,27 @@
+# Données (gérées par DVC) : on ignore le contenu, pas les dossiers
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/features/*
+!data/features/.gitkeep
+
+# Fichiers pointeurs DVC
+!*.dvc
+.dvc/tmp/
+
+# Modèles
+models/*.pkl
+models/*.onnx
+
+# MLflow
+mlruns/
+
+# Environnements
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
